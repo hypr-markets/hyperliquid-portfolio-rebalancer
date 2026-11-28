@@ -1,7 +1,7 @@
 {
-  "name": "hypr-basket-rebalancer",
+  "name": "hyperliquid-portfolio-rebalancer",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Free Hyperliquid basket rebalancer for Mac and Windows by Hypr Markets",
   "license": "MIT",
   "type": "module",

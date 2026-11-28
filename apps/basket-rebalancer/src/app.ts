@@ -17,7 +17,7 @@ export const basketApp: AppDefinition<BasketConfig> = {
   fields: [
     {
       key: "mode",
-      label: "Hold",
+      label: "The basket holds",
       type: "select",
       group: "Basket",
       options: [
@@ -93,7 +93,7 @@ export const basketApp: AppDefinition<BasketConfig> = {
   riskDefaults: { maxLossUsd: 0, closeOnStop: false },
   warnings: [
     "Rebalancing sells coins that went up and buys coins that went down. If one coin keeps rising, you end up with less of it than if you had just held.",
-    "Every rebalance pays trading fees (including the 0.05% Hypr Markets fee) and, with market orders, the spread.",
+    "Every rebalance pays trading fees and, with market orders, the spread.",
     "Spot tokens on Hyperliquid such as UBTC, UETH and USOL are wrapped versions of the real coins, backed by a bridge that could fail.",
   ],
 };
