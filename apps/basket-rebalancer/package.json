@@ -1,0 +1,70 @@
+{
+  "name": "hypr-basket-rebalancer",
+  "productName": "Hypr Basket Rebalancer",
+  "version": "0.1.0",
+  "description": "Free Hyperliquid basket rebalancer for Mac and Windows by Hypr Markets",
+  "author": "Hypr Markets",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main.cjs",
+  "repository": "hypr-markets/hypr-basket-rebalancer",
+  "homepage": "https://app.hypr.markets/tools/hyperliquid-portfolio-rebalancer",
+  "build": {
+    "appId": "markets.hypr.basket-rebalancer",
+    "productName": "Hypr Basket Rebalancer",
+    "electronVersion": "38.2.2",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "artifactName": "Hypr-Basket-Rebalancer-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.finance",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "identity": null
+    },
+    "dmg": {
+      "artifactName": "Hypr-Basket-Rebalancer-mac.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "artifactName": "Hypr-Basket-Rebalancer-windows-setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Finance",
+      "artifactName": "Hypr-Basket-Rebalancer-linux.${ext}"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "hypr-markets",
+      "repo": "hypr-basket-rebalancer",
+      "releaseType": "release"
+    }
+  }
+}
